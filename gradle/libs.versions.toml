@@ -1,5 +1,5 @@
 [versions]
-junit = "5.14.4"
+junit = "5.14.5"
 awaitility = "4.3.0"
 spotless = "8.12.0"
 mockito="5.24.0"
