@@ -1,6 +1,6 @@
 [versions]
 junit = "5.14.5"
-awaitility = "4.3.0"
+awaitility = "4.4.0"
 spotless = "8.12.0"
 mockito="5.25.0"
 jacoco = "0.8.16"
